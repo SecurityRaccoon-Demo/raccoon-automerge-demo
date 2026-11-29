@@ -1,5 +1,5 @@
 # raccoon-automerge-demo
 
-Public fixture used only to rehearse Raccoon's opt-in auto-merge of a low-risk dependency fix.
+Public fixture used for a Security Raccoon auto-merge rehearsal.
 
-There are no secrets in this repository. One dependency is pinned to an older version that has a medium-severity advisory fixed by a minor bump.
+The module pins `github.com/go-chi/chi/v5` at v5.3.2 (CVE-2026-114437, Medium; patch fix in v5.4.0). The required status check is the workflow job named `ci`.
