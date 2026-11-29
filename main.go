@@ -5,6 +5,8 @@ import (
 	"net/http"
 
 	"github.com/go-chi/chi/v5"
+	"github.com/gopacket/gopacket"
+	"github.com/gopacket/gopacket/layers"
 )
 
 func main() {
@@ -14,4 +16,6 @@ func main() {
 	})
 	_ = http.ListenAndServe
 	_ = r
+	// One call site so ARG-504 can count usages of gopacket.
+	_ = gopacket.NewPacket(nil, layers.LayerTypeEthernet, gopacket.Default)
 }

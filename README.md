@@ -2,4 +2,9 @@
 
 Public fixture used for a Security Raccoon auto-merge rehearsal.
 
-The module pins `github.com/go-chi/chi/v5` at v5.3.2 (CVE-2026-114437, Medium; patch fix in v5.4.0). The required status check is the workflow job named `ci`.
+The module pins:
+
+- `github.com/go-chi/chi/v5` at v5.3.2 (CVE-2026-114437, Medium; fixed in v5.4.0)
+- `github.com/gopacket/gopacket` at v1.7.1 ([GHSA-358w-w75h-x6rx](https://github.com/advisories/GHSA-358w-w75h-x6rx), CVE-2026-119299, Medium; patch fix in v1.7.2)
+
+The required status check is the workflow job named `ci`.
