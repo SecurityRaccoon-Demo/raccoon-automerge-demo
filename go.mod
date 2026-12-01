@@ -6,7 +6,7 @@ require github.com/go-chi/chi/v5 v5.4.0
 
 require (
 	github.com/gopacket/gopacket v1.7.2
-	github.com/redis/go-redis/v9 v9.7.1
+	github.com/redis/go-redis/v9 v9.5.0
 )
 
 require (
