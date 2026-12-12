@@ -1,6 +1,6 @@
 module github.com/SecurityRaccoon-Demo/raccoon-automerge-demo
 
-go 1.25.13
+go 1.26.9
 
 require github.com/go-chi/chi/v5 v5.4.0
 
